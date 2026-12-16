@@ -1,19 +1,29 @@
-<!DOCTYPE html>
+\<!DOCTYPE html>
 
-<html lang="en"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>Voilna-Bin</title>
+\<html lang="en">
 
-<style> * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; } body { background: #f4f5f9; color: #25283b; } header { background: #292c48; color: white; padding: 22px 8%; display: flex; justify-content: space-between; align-items: center; } header h1 { font-size: 25px; } header span { color: #a9a6ff; } .container { width: 85%; max-width: 1100px; margin: 40px auto; } .welcome { margin-bottom: 30px; } .welcome h2 { font-size: 28px; margin-bottom: 8px; } .welcome p { color: #777; } .dashboard { display: grid; grid-template-columns: 1fr 1fr; gap: 25px; } .card { background: white; padding: 25px; border-radius: 12px; box-shadow: 0 3px 12px rgba(0,0,0,0.05); } .card h3 { margin-bottom: 20px; font-size: 19px; } input { width: 100%; padding: 13px; border: 1px solid #ddd; border-radius: 7px; outline: none; margin-bottom: 15px; } button { border: none; padding: 11px 20px; border-radius: 7px; cursor: pointer; font-size: 14px; } .add-btn { background: #625bea; color: white; } .delete-btn { background: #ffe5e5; color: #d93636; } .task { background: #f7f7fb; padding: 15px; border-radius: 8px; margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; } .trash-card { margin-top: 25px; border-left: 5px solid #e36c6c; } .trash-item { background: #fff3f3; padding: 14px; border-radius: 7px; margin-top: 12px; color: #a34b4b; } .empty { color: #999; font-size: 14px; } footer { text-align: center; padding: 25px; color: #999; font-size: 13px; } @media(max-width: 700px) { .dashboard { grid-template-columns: 1fr; } .container { width: 90%; } header { padding: 20px 5%; } } </style>
+\<head>
+\<meta charset="UTF-8">
+\<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-</head>
+\<title>Voilna-Bin | Suresh Branch\</title>
 
-<body>
+\<style>  \* {     margin: 0;     padding: 0;     box-sizing: border-box;     font-family: Arial, sans-serif; }  body {     background: #f4f5f9;     color: #25283b;     overflow-x: hidden; }  /\* Background Animation \*/  body::before, body::after {     content: "";     position: fixed;     width: 250px;     height: 250px;     border-radius: 50%;     background: rgba(98, 91, 234, 0.08);     z-index: -1;     animation: float 7s infinite alternate ease-in-out; }  body::before {     top: 15%;     left: -100px; }  body::after {     bottom: 5%;     right: -100px;     animation-delay: 2s; }  @keyframes float {     from {         transform: translateY(0);     }     to {         transform: translateY(-70px);     } }  /\* Header \*/  header {     background: #292c48;     color: white;     padding: 22px 8%;     display: flex;     justify-content: space-between;     align-items: center;     animation: slideDown 1s ease; }  header h1 {     font-size: 25px; }  header span {     color: #a9a6ff; }  header p {     letter-spacing: 1px; }  /\* Main Container \*/  .container {     width: 85%;     max-width: 1100px;     margin: 40px auto; }  /\* Welcome Animation \*/  .welcome {     margin-bottom: 30px;     animation: fadeIn 1.2s ease; }  .welcome h2 {     font-size: 28px;     margin-bottom: 8px; }  .welcome p {     color: #777; }  /\* Dashboard \*/  .dashboard {     display: grid;     grid-template-columns: 1fr 1fr;     gap: 25px; }  /\* Card Animation \*/  .card {     background: white;     padding: 25px;     border-radius: 12px;     box-shadow: 0 3px 12px rgba(0,0,0,0.05);     animation: fadeUp 1s ease both;     transition: transform 0.4s, box-shadow 0.4s; }  .card\:hover {     transform: translateY(-7px);     box-shadow: 0 10px 25px rgba(0,0,0,0.12); }  .card\:nth-child(2) {     animation-delay: 0.3s; }  .card h3 {     margin-bottom: 20px;     font-size: 19px; }  /\* Input \*/  input {     width: 100%;     padding: 13px;     border: 1px solid #ddd;     border-radius: 7px;     outline: none;     margin-bottom: 15px;     transition: 0.3s; }  input\:focus {     border-color: #625bea;     box-shadow: 0 0 8px rgba(98,91,234,0.2); }  /\* Buttons \*/  button {     border: none;     padding: 11px 20px;     border-radius: 7px;     cursor: pointer;     font-size: 14px;     transition: 0.3s; }  .add-btn {     background: #625bea;     color: white; }  .add-btn\:hover {     background: #4038c9;     transform: scale(1.05); }  .delete-btn {     background: #ffe5e5;     color: #d93636; }  .delete-btn\:hover {     background: #d93636;     color: white;     transform: scale(1.05); }  /\* Task Animation \*/  .task {     background: #f7f7fb;     padding: 15px;     border-radius: 8px;     margin-bottom: 12px;     display: flex;     justify-content: space-between;     align-items: center;     animation: fadeIn 1s ease;     transition: 0.3s; }  .task\:hover {     transform: translateX(7px);     background: #ededff; }  /\* Trash Section \*/  .trash-card {     margin-top: 25px;     border-left: 5px solid #e36c6c;     animation-delay: 0.5s; }  .trash-item {     background: #fff3f3;     padding: 14px;     border-radius: 7px;     margin-top: 12px;     color: #a34b4b;     animation: fadeIn 1s ease; }  .empty {     color: #999;     font-size: 14px; }  /\* Footer \*/  footer {     text-align: center;     padding: 25px;     color: #999;     font-size: 13px;     animation: fadeIn 2s ease; }  /\* Keyframe Animations \*/  @keyframes fadeIn {     from {         opacity: 0;     }     to {         opacity: 1;     } }  @keyframes fadeUp {     from {         opacity: 0;         transform: translateY(40px);     }     to {         opacity: 1;         transform: translateY(0);     } }  @keyframes slideDown {     from {         opacity: 0;         transform: translateY(-40px);     }     to {         opacity: 1;         transform: translateY(0);     } }  /\* Mobile Responsive \*/  @media(max-width: 700px) {      .dashboard {         grid-template-columns: 1fr;     }      .container {         width: 90%;     }      header {         padding: 20px 5%;     }  }  @media (prefers-reduced-motion: reduce) {     \*, \*::before, \*::after {         animation: none !important;         transition: none !important;     } }  \</style>
 
-<header> <h1>Voilna<span>-Bin</span></h1> <p>Task Management</p> </header>
+\</head>
 
-<div class="container">
+\<body>
 
+\<header>
+&#x20;   \<h1>Voilna\<span>-Bin\</span>\</h1>
+&#x20;   \<p>Task Management | Suresh Branch\</p>
+\</header>
+
+\<div class="container">
+
+```
 <div class="welcome">
-    <h2>My Dashboard</h2>
+    <h2>My Dashboard ✨</h2>
     <p>Manage your tasks and keep your workspace clean.</p>
 </div>
 
@@ -44,6 +54,7 @@
             <span>Prepare assignment</span>
             <button class="delete-btn">Delete</button>
         </div>
+
     </div>
 
 </div>
@@ -56,11 +67,15 @@
     <div class="trash-item">
         No deleted tasks yet.
     </div>
-</div>
-
 
 </div>
+```
 
-<footer> © 2026 Voilna-Bin | Keep your tasks organized. </footer>
+\</div>
 
-</body> </html>
+\<footer>
+&#x20;   © 2026 Voilna-Bin | Suresh Branch | Keep your tasks organized.
+\</footer>
+
+\</body>
+\</html>
